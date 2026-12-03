@@ -45,13 +45,13 @@ with a default-deny security policy.
 
 | Conduit | Path | Permitted Traffic | Security Controls | Example SL-T |
 |---|---|---|---|---|
-| C1 | Z1 → Z3 | HTTPS to authorized remote access gateway | Firewall, MFA, session logging | SL 3 |
-| C2 | Z3 → Z2 | RDP/SSH to authorized systems | Firewall, jump hosts, tiered administration | SL 3 |
-| C3 | Z2 → Z4 | Authorized engineering and supervisory communications | Firewall, ACLs, least privilege | SL 2 |
-| C4 | Z4 → Z5 | Approved industrial protocols, such as Modbus/TCP (502) | Industrial firewall, ACLs, protocol inspection | SL 3 |
-| C5 | Z4 → Z2 | Required OT authentication, DNS, NTP and logging | Restricted to authorized OT servers | SL 2 |
-| C6 | Z5 → Z6 | Process control and field communications | Physical isolation or protocol-specific controls | Risk-based |
-| C7 | Z2 → Z3 | Approved historian or data replication | Data brokering, firewall, restricted endpoints | SL 3 |
+| C1 | Z1→Z3 | HTTPS to authorized remote access gateway | Firewall, MFA, session logging | SL 3 |
+| C2 | Z3→Z2 | RDP/SSH to authorized systems | Firewall, jump hosts, tiered administration | SL 3 |
+| C3 | Z2→Z4 | Authorized engineering and supervisory communications | Firewall, ACLs, least privilege | SL 2 |
+| C4 | Z4→Z5 | Approved industrial protocols, such as Modbus/TCP (502) | Industrial firewall, ACLs, protocol inspection | SL 3 |
+| C5 | Z4→Z2 | Required OT authentication, DNS, NTP and logging | Restricted to authorized OT servers | SL 2 |
+| C6 | Z5→Z6 | Process control and field communications | Physical isolation or protocol specific controls | Risk-based |
+| C7 | Z2→Z3 | Approved historian or data replication | Data brokering, firewall, restricted endpoints | SL 3 |
 
 Conduit permissions must be restricted by source, destination,
 protocol, port, direction, and operational requirement.
